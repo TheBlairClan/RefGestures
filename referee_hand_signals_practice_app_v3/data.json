@@ -1,0 +1,194 @@
+[
+  {
+    "id": "Figure 1",
+    "figure": 1,
+    "image": "images/image1.png",
+    "meaning": "Alternate Possession/Offsetting Fouls"
+  },
+  {
+    "id": "Figure 2",
+    "figure": 2,
+    "image": "images/image2.png",
+    "meaning": "Blocking/Illegal Pick"
+  },
+  {
+    "id": "Figure 3",
+    "figure": 3,
+    "image": "images/image3.png",
+    "meaning": "Charge"
+  },
+  {
+    "id": "Figure 4",
+    "figure": 4,
+    "image": "images/image4.png",
+    "meaning": "Cover"
+  },
+  {
+    "id": "Figure 5",
+    "figure": 5,
+    "image": "images/image5.png",
+    "meaning": "Cross Check"
+  },
+  {
+    "id": "Figure 6",
+    "figure": 6,
+    "image": "images/image6.png",
+    "meaning": "Dangerous Follow-Through or Dangerous Propelling"
+  },
+  {
+    "id": "Figure 7",
+    "figure": 7,
+    "image": "images/image7.png",
+    "meaning": "Dangerous Contact (fist on shoulder)"
+  },
+  {
+    "id": "Figure 8",
+    "figure": 8,
+    "image": "images/image8.png",
+    "meaning": "Dangerous Stick in the Sphere"
+  },
+  {
+    "id": "Figure 9",
+    "figure": 9,
+    "image": "images/image9.png",
+    "meaning": "Delay of Game"
+  },
+  {
+    "id": "Figure 10",
+    "figure": 10,
+    "image": "images/image10.png",
+    "meaning": "Early Entry (hand moving over an imaginary line)"
+  },
+  {
+    "id": "Figure 11",
+    "figure": 11,
+    "image": "images/image11.png",
+    "meaning": "Embellishment/Flopping"
+  },
+  {
+    "id": "Figure 12",
+    "figure": 12,
+    "image": "images/image12.png",
+    "meaning": "Empty stick check (palm to palm)"
+  },
+  {
+    "id": "Figure 13",
+    "figure": 13,
+    "image": "images/image13.png",
+    "meaning": "Forcing Through"
+  },
+  {
+    "id": "Figure 14",
+    "figure": 14,
+    "image": "images/image14.png",
+    "meaning": "Free Position Shot False Start (1 finger is warning)"
+  },
+  {
+    "id": "Figure 15",
+    "figure": 15,
+    "image": "images/image15.png",
+    "meaning": "Goal"
+  },
+  {
+    "id": "Figure 16",
+    "figure": 16,
+    "image": "images/image16.png",
+    "meaning": "Goal Circle Foul (chopping motion toward circle)"
+  },
+  {
+    "id": "Figure 17",
+    "figure": 17,
+    "image": "images/image17.png",
+    "meaning": "Holding"
+  },
+  {
+    "id": "Figure 18",
+    "figure": 18,
+    "image": "images/image18.png",
+    "meaning": "Illegal Cradle"
+  },
+  {
+    "id": "Figure 19",
+    "figure": 19,
+    "image": "images/image19.png",
+    "meaning": "Illegal Procedure"
+  },
+  {
+    "id": "Figure 20",
+    "figure": 20,
+    "image": "images/image20.png",
+    "meaning": "Illegal Use of the Stick"
+  },
+  {
+    "id": "Figure 21",
+    "figure": 21,
+    "image": "images/image21.png",
+    "meaning": "Misconduct"
+  },
+  {
+    "id": "Figure 22",
+    "figure": 22,
+    "image": "images/image22.png",
+    "meaning": "Non-Engagement (finger is warning) (not giving 2 meters)"
+  },
+  {
+    "id": "Figure 23",
+    "figure": 23,
+    "image": "images/image23.png",
+    "meaning": "Offside"
+  },
+  {
+    "id": "Figure 24",
+    "figure": 24,
+    "image": "images/image24.png",
+    "meaning": "Possession Clock Reset (fresh 90)"
+  },
+  {
+    "id": "Figure 25",
+    "figure": 25,
+    "image": "images/image25.png",
+    "meaning": "60 second reset (pumping motion up)"
+  },
+  {
+    "id": "Figure 26",
+    "figure": 26,
+    "image": "images/image26.png",
+    "meaning": "Pushing"
+  },
+  {
+    "id": "Figure 27",
+    "figure": 27,
+    "image": "images/image27.png",
+    "meaning": "Shooting Space"
+  },
+  {
+    "id": "Figure 28",
+    "figure": 28,
+    "image": "images/image28.png",
+    "meaning": "Slashing"
+  },
+  {
+    "id": "Figure 29",
+    "figure": 29,
+    "image": "images/image29.png",
+    "meaning": "Three Seconds"
+  },
+  {
+    "id": "Figure 30",
+    "figure": 30,
+    "image": "images/image30.png",
+    "meaning": "Timeout"
+  },
+  {
+    "id": "Figure 31",
+    "figure": 31,
+    "image": "images/image31.png",
+    "meaning": "Tripping"
+  },
+  {
+    "id": "Figure 32",
+    "figure": 32,
+    "image": "images/image32.png",
+    "meaning": "Warding Off"
+  }
+]
